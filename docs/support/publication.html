@@ -228,6 +228,9 @@
                       <a href="#play-store"> How can I create an account on the Play Store (Android)? </a>
                     </li>
                     <li>
+                      <a href="#google-verifications"> How to finish setting up your Google Developer Account? </a>
+                    </li>
+                    <li>
                       <a href="#google-invite"> How to add Makappi to your Google Developer Account? </a>
                     </li>
                   </ul>
@@ -240,6 +243,7 @@
                   <p>There are a few steps required to publish the App:</p>
                   <ul>
                     <li class="mb-2"> Create an Apple Developer Account and Google Play account. You will have to pay a $99 annual fee to Apple and a one time $25 fee to Google. </li>
+                    <li class="mb-2"> Complete the verifications Google asks for in the Play Console. Your App cannot be published until they are all done, <a href="#google-verifications">see the details here</a>. </li>
                     <li class="mb-2"> Invite Makappi to both accounts. This is required so we can publish your App. </li>
                     <li class="mb-2"> There is a validation process on the App Store and the Play store. Publishing the App can take up to two weeks. </li>
                   </ul>
@@ -292,7 +296,42 @@
                     </li>
                     <li class="mb-2"> Create a Google Developer account for your company <a href="https://play.google.com/apps/publish/signup/" target="_blank" class="hover-3">here</a>. <strong>Make sure you choose "Organization" as your account type and not "Personal". It is simpler to launch your app with an Organization account because Personal accounts involve extra requirements and may delay publication.</strong>
                     </li>
+                    <li class="mb-2"> Google will ask for the D-U-N-S number of your company. It is the same number as the one Apple asks for. </li>
+                    <li class="mb-2"> Creating the account is not the last step: Google then asks you to complete a few verifications, <a href="#google-verifications">see below</a>. </li>
                   </ul>
+                </div>
+            </section>
+            <section id="google-verifications" class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <h2 class="mb-3">How to finish setting up your Google Developer Account?</h2>
+                  <p> Once your account is created, the home page of your <a href="https://play.google.com/console/developers" target="_blank" class="hover-3">Google Play Console</a> displays a 'Finish setting up your developer account' block, with a list of verifications marked 'Action required'. </p>
+                  <p>
+                    <strong>As long as these verifications are not all completed, no app can be created or published on your account.</strong> Please complete them right after creating your account, even if you have already invited Makappi.
+                  </p>
+                  <img src="../assets/img/support/google-account-verifications.png" width="700" class="img-fluid rounded mx-auto d-block mb-6" alt="Google Play Console home page showing the verifications to complete" />
+                  <p>The list depends on your account. Google can ask you to:</p>
+                  <ul>
+                    <li class="mb-2">
+                      <strong>Verify your identity:</strong> upload an official document proving the registration of your company and an identity document of the person representing it. The company name and address must be exactly the same as on your D-U-N-S profile.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Verify your organization's website:</strong> Google checks that the website belongs to you with <a href="https://search.google.com/search-console" target="_blank" class="hover-3">Google Search Console</a>. Add your website to Search Console, then send the verification request from the Play Console. The request is approved automatically if you use the same Google account on both.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Verify your phone numbers and email addresses:</strong> Google sends you a 6-digit code by text message, phone call or email. Phone numbers can only be verified once your identity and your website are verified.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Declare your trader status:</strong> tell Google whether your company acts as a trader, which is generally the case for a business selling its products.
+                    </li>
+                  </ul>
+                  <p>A few things to keep in mind:</p>
+                  <ul>
+                    <li class="mb-2"> Some of these steps, like the trader status and the phone numbers, can only be done by the owner of the account. Makappi cannot complete them for you, even with an Admin access. </li>
+                    <li class="mb-2"> Google reviews your documents, which can take a few days. Come back to the Play Console until the list is empty: some steps only become available once the previous ones are validated. </li>
+                    <li class="mb-2"> Everything is done when the 'Finish setting up your developer account' block is no longer displayed on the home page. </li>
+                  </ul>
+                  <p> You will find more details in the <a href="https://support.google.com/googleplay/android-developer/answer/10841920?hl=en" target="_blank" class="hover-3">Google Play Console Help</a>. </p>
                 </div>
             </section>
             <section id="google-invite" class="wrapper pt-8">
@@ -306,6 +345,7 @@
                     <li class="mb-2"> In the 'Permission' section, click on 'Account permissions' then select 'Admin (all permissions)' next to App access </li>
                     <li class="mb-2"> Then tap on 'Invite User' in the bottom right of the screen </li>
                   </ul>
+                  <p> Inviting Makappi is not enough to publish your App: make sure the <a href="#google-verifications">verifications requested by Google</a> are completed as well. </p>
                 </div>
             </section>
             <a href="../support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">

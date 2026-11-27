@@ -228,6 +228,9 @@
                       <a href="#play-store"> Comment créer un compte sur le Play Store (Android) ? </a>
                     </li>
                     <li>
+                      <a href="#google-verifications"> Comment finaliser la configuration de votre compte Google Developer ? </a>
+                    </li>
+                    <li>
                       <a href="#google-invite"> Comment inviter Makappi sur votre compte Google Developer ? </a>
                     </li>
                   </ul>
@@ -240,12 +243,13 @@
                   <p>Il y a plusieurs étapes pour publier votre App :</p>
                   <ul>
                     <li class="mb-2"> Vous devez créer un compte Apple Developer et un compte Google Play. Vous devrez payer un abonnement annuel de $99 à Apple et faire un paiement unique de $25 à Google. </li>
+                    <li class="mb-2"> Vous devrez réaliser les vérifications demandées par Google dans la Play Console. Votre App ne peut pas être publiée tant qu'elles ne sont pas toutes terminées, <a href="#google-verifications">voir le détail ici</a>. </li>
                     <li class="mb-2"> Vous devrez ensuite inviter Makappi sur ces deux comptes. Cette étape est nécessaire pour que nous puissions publier votre App. </li>
                     <li class="mb-2"> Il y a ensuite un processus de validation par l'App Store et le Play Store. Publier l'App peut prendre jusqu'à deux semaines. </li>
                   </ul>
                 </div>
             </section>
-            <section id="stores" class="wrapper pt-8">
+            <section id="apple-store" class="wrapper pt-8">
               <div class="card">
                 <div class="card-body p-10">
                   <h2 class="mb-3">Comment créer un compte sur l'App Store (Apple) ?</h2>
@@ -280,7 +284,7 @@
                   <p>C'est tout ! Une fois l'accès accordé par Apple, nous nous occupons de générer la clé d'API.</p>
                 </div>
             </section>
-            <section id="stores" class="wrapper pt-8">
+            <section id="play-store" class="wrapper pt-8">
               <div class="card">
                 <div class="card-body p-10">
                   <h2 class="mb-3">Comment créer un compte sur le Play Store (Android) ?</h2>
@@ -291,7 +295,42 @@
                     </li>
                     <li class="mb-2"> Créez ensuite un compte Google Developer account pour votre société <a href="https://play.google.com/apps/publish/signup/" target="_blank" class="hover-3">en cliquant ici</a>. <strong>Il est important de choisir "Organization" comme type de compte et pas "Personal". Il est plus simple de lancer votre App avec un compte Organization, car les comptes Personal impliquent des exigences supplémentaires et peuvent retarder la publication.</strong>
                     </li>
+                    <li class="mb-2"> Google vous demandera le numéro D-U-N-S de votre société. C'est le même numéro que celui demandé par Apple. </li>
+                    <li class="mb-2"> La création du compte n'est pas la dernière étape : Google vous demande ensuite de réaliser quelques vérifications, <a href="#google-verifications">voir ci-dessous</a>. </li>
                   </ul>
+                </div>
+            </section>
+            <section id="google-verifications" class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <h2 class="mb-3">Comment finaliser la configuration de votre compte Google Developer ?</h2>
+                  <p> Une fois votre compte créé, la page d'accueil de votre <a href="https://play.google.com/console/developers" target="_blank" class="hover-3">Google Play Console</a> affiche un encart vous invitant à terminer la configuration de votre compte de développeur ('Finish setting up your developer account' en anglais), avec une liste de vérifications marquées 'Action requise'. </p>
+                  <p>
+                    <strong>Tant que ces vérifications ne sont pas toutes terminées, aucune App ne peut être créée ni publiée sur votre compte.</strong> Merci de les réaliser dès la création de votre compte, même si vous avez déjà invité Makappi.
+                  </p>
+                  <img src="../../assets/img/support/google-account-verifications.png" width="700" class="img-fluid rounded mx-auto d-block mb-6" alt="Page d'accueil de la Google Play Console avec les vérifications à réaliser" />
+                  <p>La liste dépend de votre compte. Google peut vous demander de :</p>
+                  <ul>
+                    <li class="mb-2">
+                      <strong>Valider votre identité :</strong> envoyez un document officiel prouvant l'immatriculation de votre société et une pièce d'identité de la personne qui la représente. Le nom et l'adresse de la société doivent être exactement les mêmes que sur votre profil D-U-N-S.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Valider le site web de votre organisation :</strong> Google vérifie que le site vous appartient avec la <a href="https://search.google.com/search-console" target="_blank" class="hover-3">Google Search Console</a>. Ajoutez votre site dans la Search Console, puis envoyez la demande de validation depuis la Play Console. La demande est approuvée automatiquement si vous utilisez le même compte Google des deux côtés.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Valider vos numéros de téléphone et vos adresses e-mail :</strong> Google vous envoie un code à 6 chiffres par SMS, appel vocal ou e-mail. Les numéros de téléphone ne peuvent être validés qu'une fois votre identité et votre site web validés.
+                    </li>
+                    <li class="mb-2">
+                      <strong>Déclarer votre statut de professionnel :</strong> indiquez à Google si votre société agit en tant que professionnel ('trader' en anglais), ce qui est généralement le cas d'une entreprise qui vend ses produits.
+                    </li>
+                  </ul>
+                  <p>Quelques points à garder en tête :</p>
+                  <ul>
+                    <li class="mb-2"> Certaines de ces étapes, comme le statut de professionnel et les numéros de téléphone, ne peuvent être réalisées que par le propriétaire du compte. Makappi ne peut pas les faire à votre place, même avec un accès Administrateur. </li>
+                    <li class="mb-2"> Google examine vos documents, ce qui peut prendre quelques jours. Revenez sur la Play Console jusqu'à ce que la liste soit vide : certaines étapes ne deviennent disponibles qu'une fois les précédentes validées. </li>
+                    <li class="mb-2"> Tout est terminé quand l'encart n'est plus affiché sur la page d'accueil. </li>
+                  </ul>
+                  <p> Vous trouverez plus de détails dans l'<a href="https://support.google.com/googleplay/android-developer/answer/10841920?hl=fr" target="_blank" class="hover-3">aide de la Google Play Console</a>. </p>
                 </div>
             </section>
             <section id="google-invite" class="wrapper pt-8">
@@ -305,6 +344,7 @@
                     <li class="mb-2"> Dans la rubrique 'Autorisations', cliquez sur 'Autorisations du compte' puis sélectionnez 'Administrateur (toutes les autorisations)'. </li>
                     <li class="mb-2"> Puis cliquez sur 'Inviter un utilisateur' en bas à droite de l'écran. </li>
                   </ul>
+                  <p> Inviter Makappi ne suffit pas pour publier votre App : assurez-vous que les <a href="#google-verifications">vérifications demandées par Google</a> sont également terminées. </p>
                 </div>
             </section>
             <a href="../../fr/support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">

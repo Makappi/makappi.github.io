@@ -49,7 +49,7 @@
                   </p>
 
                   <ul class="mb-8">
-                    <li><a href="#app-banner">1. Activez la bannière d'app sur votre boutique mobile</a></li>
+                    <li><a href="#app-banner">1. Activez la bannière d'app sur votre boutique mobile</a>, et <a href="#desktop-qr-code">le bloc QR code sur ordinateur</a></li>
                     <li><a href="#links">2. Mettez des liens vers votre App partout</a></li>
                     <li><a href="#universal-links">3. Configurez les liens universels</a></li>
                     <li><a href="#launch">4. Annoncez le lancement</a></li>
@@ -68,14 +68,33 @@
                     <li>Vous choisissez le message, le texte du bouton, les couleurs et la position (en haut de page ou fixée en bas).</li>
                     <li>Dans les réglages avancés, vous pouvez définir un délai d'affichage, la durée pendant laquelle elle reste masquée quand un client la ferme, et les pages où elle ne doit pas apparaître.</li>
                   </ul>
-                  <p>Pour la mettre en place, dans votre dashboard Makappi, allez dans <strong>Paramètres</strong> &gt; <strong>Bannière d'app</strong>, puis suivez les trois étapes :</p>
+                  <p>Pour la mettre en place, dans votre dashboard Makappi, allez dans <strong>Paramètres</strong> &gt; <strong>Bannière d'app et QR code</strong>, puis suivez les trois étapes :</p>
                   <ol>
-                    <li>Personnalisez la bannière et enregistrez.</li>
-                    <li>Activez <strong>App banner</strong> dans l'éditeur de thème Shopify, puis enregistrez.</li>
+                    <li>Activez la <strong>Bannière mobile</strong>, personnalisez-la et enregistrez.</li>
+                    <li>Activez <strong>Bannière et QR code d’app</strong> dans l'éditeur de thème Shopify, puis enregistrez.</li>
                     <li>Vérifiez le résultat sur votre téléphone : scannez le QR code affiché dans le dashboard.</li>
                   </ol>
                   <p>
                     <strong>Astuce :</strong> utilisez le message court pour donner une raison de télécharger, par exemple <em>« 10 € offerts sur votre première commande dans l'App »</em> (voir <a href="#offer">la partie 5</a>).
+                  </p>
+
+                  <h4 id="desktop-qr-code" class="mt-6" style="scroll-margin-top: 8rem;">Sur ordinateur : le bloc QR code</h4>
+                  <p>
+                    Les visiteurs qui parcourent votre boutique sur un ordinateur ne peuvent pas installer votre App depuis celui-ci. Le bloc QR code leur affiche un petit bloc flottant en bas de la page, avec un titre, un sous-titre et un QR code. Ils le scannent avec leur téléphone et arrivent sur l'App Store ou Google Play, selon leur appareil.
+                  </p>
+                  <ul>
+                    <li>Il n'apparaît que sur ordinateur, jamais sur téléphone ni tablette.</li>
+                    <li>Vous choisissez le titre, le sous-titre, la position (en bas à droite ou en bas à gauche) et la distance depuis le bas de l'écran, pour le garder au-dessus d'un autre bouton comme un widget de chat ou de fidélité. Sans texte personnalisé, il affiche <em>« Téléchargez l'app [nom de votre App] »</em> et <em>« Scannez le QR code pour la télécharger »</em>, traduits dans la langue de votre boutique.</li>
+                    <li>Un visiteur qui le ferme ne le revoit pas pendant la durée définie dans les réglages avancés de la bannière mobile. Il n'est jamais affiché au checkout.</li>
+                  </ul>
+                  <p>Pour le mettre en place, dans votre dashboard Makappi, allez dans <strong>Paramètres</strong> &gt; <strong>Bannière d'app et QR code</strong>, puis suivez les trois étapes :</p>
+                  <ol>
+                    <li>Activez le <strong>QR code sur ordinateur</strong>, choisissez les textes et la position, puis enregistrez.</li>
+                    <li>Activez <strong>Bannière et QR code d’app</strong> dans l'éditeur de thème Shopify, puis enregistrez. La bannière et le bloc QR code partagent cet interrupteur dans Shopify : si votre bannière d'app est déjà active, cette étape est déjà faite.</li>
+                    <li>Vérifiez le résultat en ouvrant votre boutique sur un ordinateur.</li>
+                  </ol>
+                  <p>
+                    Dans Makappi, la bannière et le bloc QR code sont sur la même page, chacun avec son propre interrupteur : vous pouvez activer l'un, l'autre ou les deux.
                   </p>
 
                   <h3 id="links" class="mt-8" style="scroll-margin-top: 8rem;">2. Mettez des liens vers votre App partout</h3>
@@ -95,8 +114,17 @@
                     <li class="mb-2"><strong>Boutiques physiques et événements :</strong> une affiche avec QR code en caisse, sur les tickets, sur les marchés et les pop-up stores.</li>
                   </ul>
                   <p>
-                    <strong>Astuce :</strong> créez une page « Notre App » sur votre boutique Shopify, avec les deux badges, quelques captures d'écran et votre offre. Vous avez alors un seul lien qui fonctionne pour tous les clients, iPhone ou Android, et que vous pouvez transformer en QR code pour vos supports imprimés.
+                    <strong>Astuce :</strong> créez une page « Notre App » sur votre boutique Shopify, avec les deux badges, quelques captures d'écran et votre offre. C'est une bonne destination pour vos newsletters et vos publications.
                   </p>
+                  <h4 id="download-link" class="mt-6" style="scroll-margin-top: 8rem;">Un seul lien de téléchargement pour iPhone et Android</h4>
+                  <p>
+                    Dans <strong>Paramètres</strong> &gt; <strong>Bannière d'app et QR code</strong>, dans le bloc QR code, vous trouverez aussi votre <strong>lien de téléchargement</strong>, de la forme <code>https://votre-boutique.com/?app=download</code>. Ce lien unique fonctionne pour tous les clients : il ouvre l'App Store sur iPhone et iPad, Google Play sur Android, et affiche le bloc QR code sur ordinateur.
+                  </p>
+                  <ul>
+                    <li>Utilisez-le là où vous ne pouvez mettre qu'un seul lien : votre bio Instagram et TikTok, un SMS, ou un QR code sur vos supports imprimés (colis, boutique, événements).</li>
+                    <li>Il fonctionne une fois votre App publiée, l'interrupteur <strong>Bannière et QR code d’app</strong> activé dans votre thème Shopify, et la bannière d'app ou le bloc QR code enregistré dans Makappi.</li>
+                    <li>Sur votre site et dans vos emails, les deux badges des stores restent le meilleur choix.</li>
+                  </ul>
 
                   <h3 id="universal-links" class="mt-8" style="scroll-margin-top: 8rem;">3. Configurez les liens universels</h3>
                   <p>

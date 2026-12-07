@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Makappi - Support > Codes promo exclusifs à l'app</title>
+  <meta name="robots" content="noindex">
+  @@include('_head.html')
+  <script>
+    trackPage("Support/AppOnlyDiscounts FR")
+  </script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
+  <div class="content-wrapper">
+    @@include('_header_fr.html', {"currentPage": "support"})
+
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-10 pb-12 pt-md-14 pb-md-16">
+        <div class="row text-center">
+          <div class="col-md-10 col-lg-8 col-xl-7 col-xxl-6 mx-auto">
+            <h1 class="display-1 mb-3">Comment réserver un code promo à votre App ?</h1>
+            <nav class="d-inline-block" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="@@webRoot/fr/support/">FAQ</a></li>
+                <li class="breadcrumb-item"><a href="@@webRoot/fr/support/">Intégrations</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Codes promo exclusifs à l'app</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row gx-0">
+          <div class="col-xl-8 mx-auto">
+            <section class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <p>
+                    Avec l'intégration « Codes promo exclusifs à l'app », un code de réduction Shopify ne fonctionne que dans votre App. Shopify le refuse partout ailleurs : un client qui le saisit sur votre boutique en ligne voit un message indiquant que le code est valable uniquement dans votre application mobile.
+                  </p>
+                  <p>
+                    C'est la façon la plus sûre de faire d'une réduction une vraie raison de télécharger votre App et d'y commander.
+                  </p>
+
+                  <h3>1. Créez le code de réduction dans Shopify</h3>
+                  <p>
+                    Dans votre admin Shopify, allez dans « Réductions » et créez un code de réduction comme d'habitude (pourcentage, montant fixe, livraison gratuite...). Rien ne change ici : les limites d'utilisation, les dates et les conditions fonctionnent comme toujours.
+                  </p>
+
+                  <h3>2. Réservez-le à votre App dans Makappi</h3>
+                  <p>
+                    Dans votre dashboard Makappi, allez dans « Intégrations » et choisissez « Codes promo exclusifs à l'app ».
+                  </p>
+                  <ul>
+                    <li>
+                      Activez l'intégration
+                    </li>
+                    <li>
+                      La première fois, cliquez sur <strong>« Accorder la permission »</strong> et validez-la dans la fenêtre Shopify. Makappi a besoin de la permission de gérer les réductions pour protéger vos codes
+                    </li>
+                    <li>
+                      Saisissez votre code, cliquez sur <strong>« Ajouter le code »</strong>, et recommencez pour chaque code à réserver
+                    </li>
+                    <li>
+                      Enregistrez
+                    </li>
+                  </ul>
+                  <p>
+                    Un message vert confirme alors que Shopify refuse ces codes en dehors de votre App. À côté de chaque code, un badge vous indique s'il est actif, programmé ou expiré dans Shopify. « Introuvable dans Shopify » signifie qu'aucune réduction n'utilise encore ce code : créez-la dans Shopify, ou vérifiez l'orthographe du code.
+                  </p>
+
+                  <h3>3. Mettez-le en avant dans votre App</h3>
+                  <p>
+                    Vos clients peuvent saisir le code dans leur panier, et vous pouvez l'appliquer pour eux depuis une bannière sur l'Accueil ou depuis une notification push. Voir <a href="@@webRoot/fr/support/codes-promo.html">Comment proposer des codes promo dans votre App ?</a>
+                  </p>
+
+                  <h3>Mettez d'abord votre App à jour</h3>
+                  <p>
+                    Seules les versions récentes de votre App peuvent utiliser un code réservé. La version minimale est indiquée en haut des réglages de l'intégration. Un client qui n'a pas mis son App à jour se voit refuser le code, comme sur votre boutique en ligne.
+                  </p>
+                  <p>
+                    Si le code est déjà utilisé, publiez la mise à jour de votre App et attendez que la plupart de vos clients l'aient installée avant de réserver le code.
+                  </p>
+
+                  <h3>Vous verrez une nouvelle réduction dans votre admin Shopify, c'est normal</h3>
+                  <p>
+                    Dans « Réductions », une réduction automatique nommée <strong>« Makappi app-only codes (do not delete) »</strong> apparaît. Elle n'accorde aucune réduction : c'est la règle qui refuse vos codes réservés en dehors de votre App.
+                  </p>
+                  <ul>
+                    <li>
+                      Ne la supprimez pas et ne la désactivez pas, vos codes réservés fonctionneraient de nouveau partout
+                    </li>
+                    <li>
+                      Si elle a été supprimée par erreur, ouvrez l'intégration dans votre dashboard Makappi et cliquez sur « Appliquer dans Shopify »
+                    </li>
+                  </ul>
+
+                  <h3>Bon à savoir</h3>
+                  <ul>
+                    <li>
+                      <strong>Vos autres codes ne changent pas</strong> : un code absent de la liste continue de fonctionner partout, comme avant
+                    </li>
+                    <li>
+                      <strong>Vous pouvez revenir en arrière à tout moment</strong> : retirer un code de la liste, ou désactiver l'intégration, le rend de nouveau valable partout
+                    </li>
+                    <li>
+                      <strong>En dehors de votre App, c'est partout</strong> : le code est aussi refusé sur une commande que vous créez vous-même dans votre admin Shopify
+                    </li>
+                    <li>
+                      <strong>Jusqu'à 100 codes</strong>, ajoutés un par un. Majuscules et minuscules sont traitées de la même façon
+                    </li>
+                    <li>
+                      <strong>Cart Hold</strong> : un panier réservé garde son code jusqu'au paiement
+                    </li>
+                  </ul>
+
+                  <p>
+                    Une question sur les codes promo exclusifs à l'app ? Écrivez-nous à <a href="mailto:support@makappi.com">support@makappi.com</a>.
+                  </p>
+
+                </div>
+              </div>
+            </section>
+
+            <a href="@@webRoot/fr/support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">
+              <i class="uil uil-arrow-left"></i>
+              <span>Retour à la FAQ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  @@include('_footer_fr.html', {"currentPage": "support"})
+  @@include('_page-progress.html')
+  @@include('_scripts.html')
+  @@include('_cookie_fr.html')
+</body>
+</html>

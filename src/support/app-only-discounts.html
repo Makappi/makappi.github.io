@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Makappi - Support > App-only discount codes</title>
+  <meta name="robots" content="noindex">
+  @@include('_head.html')
+  <script>
+    trackPage("Support/AppOnlyDiscounts")
+  </script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
+  <div class="content-wrapper">
+    @@include('_header.html', {"currentPage": "support"})
+
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-10 pb-12 pt-md-14 pb-md-16">
+        <div class="row text-center">
+          <div class="col-md-10 col-lg-8 col-xl-7 col-xxl-6 mx-auto">
+            <h1 class="display-1 mb-3">How to reserve a discount code for your App?</h1>
+            <nav class="d-inline-block" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="@@webRoot/support/">FAQ</a></li>
+                <li class="breadcrumb-item"><a href="@@webRoot/support/">Integrations</a></li>
+                <li class="breadcrumb-item active" aria-current="page">App-only discount codes</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row gx-0">
+          <div class="col-xl-8 mx-auto">
+            <section class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <p>
+                    With the "App-only discount codes" integration, a Shopify discount code only works in your App. Shopify refuses it everywhere else: a customer who types it on your online store sees a message saying that the code is only valid in your mobile app.
+                  </p>
+                  <p>
+                    It is the safest way to make a discount a real reason to download your App and order from it.
+                  </p>
+
+                  <h3>1. Create the discount code in Shopify</h3>
+                  <p>
+                    In your Shopify admin, go to "Discounts" and create a discount code as usual (percentage, fixed amount, free shipping...). Nothing changes here: usage limits, dates and conditions work as they always do.
+                  </p>
+
+                  <h3>2. Reserve it for your App in Makappi</h3>
+                  <p>
+                    In your Makappi dashboard, go to "Integrations" and choose "App-only discount codes".
+                  </p>
+                  <ul>
+                    <li>
+                      Enable the integration
+                    </li>
+                    <li>
+                      The first time, click <strong>"Grant the permission"</strong> and approve it in the Shopify window. Makappi needs the permission to manage discounts to protect your codes
+                    </li>
+                    <li>
+                      Type your code, click <strong>"Add the code"</strong>, and repeat for each code you want to reserve
+                    </li>
+                    <li>
+                      Save
+                    </li>
+                  </ul>
+                  <p>
+                    A green message then confirms that Shopify refuses these codes outside your App. Next to each code, a badge tells you whether it is active, scheduled or expired in Shopify. "Not found in Shopify" means that no discount uses this code yet: create it in Shopify, or check its spelling.
+                  </p>
+
+                  <h3>3. Promote it in your App</h3>
+                  <p>
+                    Your customers can type the code in their cart, and you can apply it for them from a banner on the Home page or from a push notification. See <a href="@@webRoot/support/discount-codes.html">How to offer discount codes in your App?</a>
+                  </p>
+
+                  <h3>Update your App first</h3>
+                  <p>
+                    Only the recent versions of your App can use a reserved code. The minimum version is shown at the top of the integration settings. A customer who has not updated their App is refused the code, like on your online store.
+                  </p>
+                  <p>
+                    If the code is already in use, publish the update of your App and wait until most of your customers have it before reserving the code.
+                  </p>
+
+                  <h3>You will see a new discount in your Shopify admin, this is normal</h3>
+                  <p>
+                    In "Discounts", an automatic discount named <strong>"Makappi app-only codes (do not delete)"</strong> appears. It gives no discount: it is the rule that refuses your reserved codes outside your App.
+                  </p>
+                  <ul>
+                    <li>
+                      Do not delete or deactivate it, your reserved codes would work everywhere again
+                    </li>
+                    <li>
+                      If it was deleted by mistake, open the integration in your Makappi dashboard and click "Apply in Shopify"
+                    </li>
+                  </ul>
+
+                  <h3>Good to know</h3>
+                  <ul>
+                    <li>
+                      <strong>Your other codes are untouched</strong>: a code that is not in the list keeps working everywhere, as before
+                    </li>
+                    <li>
+                      <strong>You can go back at any time</strong>: removing a code from the list, or disabling the integration, makes the code valid everywhere again
+                    </li>
+                    <li>
+                      <strong>Outside your App means everywhere</strong>: the code is also refused on an order you create yourself in your Shopify admin
+                    </li>
+                    <li>
+                      <strong>Up to 100 codes</strong>, listed one by one. Upper and lower case are treated alike
+                    </li>
+                    <li>
+                      <strong>Cart Hold</strong>: a reserved cart keeps its code through the payment
+                    </li>
+                  </ul>
+
+                  <p>
+                    A question about app-only discount codes? Write to us at <a href="mailto:support@makappi.com">support@makappi.com</a>.
+                  </p>
+
+                </div>
+              </div>
+            </section>
+
+            <a href="@@webRoot/support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">
+              <i class="uil uil-arrow-left"></i>
+              <span>Back to FAQ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  @@include('_footer.html', {"currentPage": "support"})
+  @@include('_page-progress.html')
+  @@include('_scripts.html')
+  @@include('_cookie.html')
+</body>
+</html>

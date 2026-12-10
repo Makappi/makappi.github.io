@@ -271,6 +271,17 @@
                     </li>
                   </ul>
                   <p> Enregistrez et publiez la modification pour qu'elle arrive dans votre app. </p>
+                  <h3>Limiter les réservations à certains clients</h3>
+                  <p> Si des clients réservent des produits à chaque live sans jamais payer, deux réglages du même écran les tiennent à l'écart des réservations. Un client écarté peut toujours ajouter au panier et acheter par le checkout habituel, simplement sans réservation, et l'app ne lui affiche rien de particulier. </p>
+                  <ul>
+                    <li>
+                      <strong>Réserver seulement pour les clients connectés</strong> : seuls les clients connectés à leur compte obtiennent une réservation. Désactivé par défaut
+                    </li>
+                    <li>
+                      <strong>Exclure un client des réservations</strong> : dans votre admin Shopify, ouvrez la fiche du client et ajoutez-lui le tag <strong>makappi-no-cart-hold</strong>. Dans les 5 minutes, il n'obtient plus de réservation, et rien ne le lui indique. Une réservation déjà en cours se termine normalement. Retirez le tag pour lui rendre les réservations
+                    </li>
+                  </ul>
+                  <p> Un client exclu qui se déconnecte n'est plus reconnu. Pour exclure quelqu'un pour de bon, activez aussi « Réserver seulement pour les clients connectés ». Les deux réglages s'appliquent dès l'enregistrement, sans publier votre app. </p>
                   <h3>Notre conseil : ne gardez les réservations actives que quand elles servent</h3>
                   <p> Les réservations sont utiles quand plusieurs clients visent le même stock limité. En dehors de ces moments, elles apportent peu et elles remplissent votre liste de brouillons. Coupez « Réservations actives » entre deux lives, et remettez-les juste avant le suivant, ou activez « Activer le cart hold uniquement pour les produits ajoutés pendant un live » pour ne réserver que les paniers de vos lives. </p>
                   <p> Pour la durée, tout dépend de la façon dont vos clients paient. S'ils paient produit par produit, 10 à 30 minutes suffisent. Si vous voulez qu'ils paient une seule fois à la fin du live, comptez la durée du live plus 15 minutes, par exemple 90 minutes pour un live d'une heure et quart. Le compte à rebours démarre au premier produit ajouté et n'est pas prolongé pendant les achats : avec une durée plus courte, les premiers produits retourneraient en vente avant la fin du live. En contrepartie, un panier abandonné bloque ses unités pendant tout le live. </p>

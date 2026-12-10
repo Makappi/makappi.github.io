@@ -109,6 +109,26 @@
                     Reserved stock shows as "Unavailable" in your inventory screen. It is set aside for a customer who is buying, and it comes back automatically.
                   </p>
 
+                  <h3>Clearing all reservations at once</h3>
+
+                  <p>
+                    After a live, or whenever you simply want a clean slate, two simple ways remove every reservation and put your stock back on sale immediately.
+                  </p>
+
+                  <p>
+                    <strong>1. Turn reservations off, then back on (recommended)</strong><br>
+                    In your Makappi dashboard, "Integrations" > "Cart Hold": turn "Reservations active" off and save. Every reservation in progress is released and its draft order deleted. Turn the option back on whenever you need it, your settings are kept.
+                  </p>
+
+                  <p>
+                    <strong>2. Delete the draft orders in Shopify</strong><br>
+                    In "Orders" > "Drafts", filter on the <strong>makappi-cart-hold</strong> tag, select them all and delete them. It is safe: the reserved stock goes back on sale right away, and your customers keep their cart, which they can still pay as usual, simply without a reservation.
+                  </p>
+
+                  <p>
+                    Either way, do it outside of a live, when no customer is paying. Only delete the drafts tagged makappi-cart-hold: the others are your own.
+                  </p>
+
                   <h3>Settings</h3>
                   <p>
                     In your Makappi dashboard, go to "Integrations" and select "Cart Hold".
@@ -136,7 +156,7 @@
                     Reservations earn their keep when several customers are after the same limited stock. Outside of those moments they bring little, and they fill your drafts list. Turn "Reservations active" off between two live sessions, and back on shortly before the next one, or switch on "Enable Cart Hold only for products added during a live" so that only the carts of your lives are reserved.
                   </p>
                   <p>
-                    For the duration, it depends on how your customers pay. If they pay product by product, 10 to 30 minutes is enough. If you want them to pay once at the end of the live, count the length of the live plus 15 minutes, for example 90 minutes for a live of an hour and a quarter. The countdown starts with the first product added and is never extended: with a shorter duration, the first products would go back on sale before the end of the live. In return, an abandoned cart blocks its units for the whole live.
+                    For the duration, it depends on how your customers pay. If they pay product by product, 10 to 30 minutes is enough. If you want them to pay once at the end of the live, count the length of the live plus 15 minutes, for example 90 minutes for a live of an hour and a quarter. The countdown starts with the first product added and is not extended while your customers shop: with a shorter duration, the first products would go back on sale before the end of the live. In return, an abandoned cart blocks its units for the whole live.
                   </p>
 
                   <h3>Good to know</h3>
@@ -152,9 +172,6 @@
                     </li>
                     <li>
                       <strong>A sale is never blocked</strong>: if a product is not eligible for a reservation, or if anything goes wrong on the reservation side, it is added to the cart anyway and can be bought as usual. The only exception is the "Refuse and invite to retry" choice above, which you enable on purpose
-                    </li>
-                    <li>
-                      <strong>Extra permissions</strong>: reserving stock requires new Shopify permissions, so you will be asked to re-authorize the Makappi app once
                     </li>
                   </ul>
 

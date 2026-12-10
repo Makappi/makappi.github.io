@@ -245,6 +245,15 @@
                     <li> Toutes les commandes provisoires créées par Makappi portent le tag <strong>makappi-cart-hold</strong>. En cas de souci, vous pouvez les retrouver avec ce tag et les supprimer sans risque : le stock réservé revient en vente immédiatement </li>
                   </ul>
                   <p> Le stock réservé apparaît comme « Indisponible » dans votre écran d'inventaire. Il est mis de côté pour un client en train d'acheter, et il revient automatiquement. </p>
+                  <h3>Libérer toutes les réservations d'un coup</h3>
+                  <p> Après un live, ou si vous voulez simplement repartir de zéro, deux moyens simples suppriment toutes les réservations et remettent le stock en vente immédiatement. </p>
+                  <p>
+                    <strong>1. Couper puis réactiver les réservations (recommandé)</strong><br> Dans votre tableau de bord Makappi, « Intégrations » > « Cart Hold » : désactivez « Réservations actives » et enregistrez. Toutes les réservations en cours sont libérées et leurs commandes provisoires supprimées. Réactivez ensuite l'option quand vous en avez besoin, vos réglages sont conservés.
+                  </p>
+                  <p>
+                    <strong>2. Supprimer les commandes provisoires dans Shopify</strong><br> Dans « Commandes » > « Brouillons », filtrez sur le tag <strong>makappi-cart-hold</strong>, sélectionnez-les toutes et supprimez-les. C'est sans risque : le stock réservé revient en vente aussitôt, et vos clients gardent leur panier, qu'ils peuvent toujours payer normalement, simplement sans réservation.
+                  </p>
+                  <p> Dans les deux cas, faites-le plutôt en dehors d'un live, quand aucun client n'est en train de payer. Ne supprimez que les commandes provisoires portant le tag makappi-cart-hold : les autres sont les vôtres. </p>
                   <h3>Réglages</h3>
                   <p> Dans votre tableau de bord Makappi, allez dans « Intégrations » et choisissez « Cart Hold ». </p>
                   <ul>
@@ -264,7 +273,7 @@
                   <p> Enregistrez et publiez la modification pour qu'elle arrive dans votre app. </p>
                   <h3>Notre conseil : ne gardez les réservations actives que quand elles servent</h3>
                   <p> Les réservations sont utiles quand plusieurs clients visent le même stock limité. En dehors de ces moments, elles apportent peu et elles remplissent votre liste de brouillons. Coupez « Réservations actives » entre deux lives, et remettez-les juste avant le suivant, ou activez « Activer le cart hold uniquement pour les produits ajoutés pendant un live » pour ne réserver que les paniers de vos lives. </p>
-                  <p> Pour la durée, tout dépend de la façon dont vos clients paient. S'ils paient produit par produit, 10 à 30 minutes suffisent. Si vous voulez qu'ils paient une seule fois à la fin du live, comptez la durée du live plus 15 minutes, par exemple 90 minutes pour un live d'une heure et quart. Le compte à rebours démarre au premier produit ajouté et n'est jamais prolongé : avec une durée plus courte, les premiers produits retourneraient en vente avant la fin du live. En contrepartie, un panier abandonné bloque ses unités pendant tout le live. </p>
+                  <p> Pour la durée, tout dépend de la façon dont vos clients paient. S'ils paient produit par produit, 10 à 30 minutes suffisent. Si vous voulez qu'ils paient une seule fois à la fin du live, comptez la durée du live plus 15 minutes, par exemple 90 minutes pour un live d'une heure et quart. Le compte à rebours démarre au premier produit ajouté et n'est pas prolongé pendant les achats : avec une durée plus courte, les premiers produits retourneraient en vente avant la fin du live. En contrepartie, un panier abandonné bloque ses unités pendant tout le live. </p>
                   <h3>Bon à savoir</h3>
                   <ul>
                     <li>
@@ -278,9 +287,6 @@
                     </li>
                     <li>
                       <strong>Une vente n'est jamais bloquée</strong> : si un produit n'est pas éligible à la réservation, ou si quoi que ce soit se passe mal côté réservation, il est quand même ajouté au panier et reste achetable comme d'habitude. La seule exception est le choix « Refuser et inviter à réessayer » ci-dessus, que vous activez volontairement
-                    </li>
-                    <li>
-                      <strong>Autorisations supplémentaires</strong> : réserver du stock demande de nouvelles autorisations Shopify, on vous demandera donc de ré-autoriser l'app Makappi une fois
                     </li>
                   </ul>
                   <p> Une question sur le Cart Hold ? Écrivez-nous à <a href="mailto:support@makappi.com">support@makappi.com</a>. </p>

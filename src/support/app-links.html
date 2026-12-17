@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Makappi - Support > Links to the App's screens</title>
+  <meta name="robots" content="noindex">
+  @@include('_head.html')
+  <script>
+    trackPage("Support/App-Links")
+  </script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
+  <div class="content-wrapper">
+    @@include('_header.html', {"currentPage": "support"})
+
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-10 pb-12 pt-md-14 pb-md-16">
+        <div class="row text-center">
+          <div class="col-md-10 col-lg-8 col-xl-7 col-xxl-6 mx-auto">
+            <h1 class="display-1 mb-3">Which links open a screen of your App?</h1>
+            <nav class="d-inline-block" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="@@webRoot/support/">FAQ</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Links to the App's screens</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row gx-0">
+          <div class="col-xl-8 mx-auto">
+            <section class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <p>
+                    A link to your shop usually opens the matching web page inside the App. Some links open a <strong>screen of the App</strong> instead, such as the cart or the customer's orders. Use them to turn a <strong>Custom HTML</strong> block of your Home page into shortcuts to these screens.
+                  </p>
+
+                  <h3>Available links</h3>
+                  <p>
+                    Replace <code>your-shop.com</code> with the domain of your shop.
+                  </p>
+                  <div class="table-responsive">
+                    <table class="table">
+                      <thead>
+                        <tr>
+                          <th scope="col">Link</th>
+                          <th scope="col">Opens</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><code>https://your-shop.com/cart</code></td>
+                          <td>The cart</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/wishlist</code></td>
+                          <td>The wishlist</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/account</code></td>
+                          <td>The customer account</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/account/orders</code></td>
+                          <td>The customer's orders</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/rewards</code></td>
+                          <td>The loyalty program, when a rewards integration is enabled</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/products/<em>product-handle</em></code></td>
+                          <td>The product page</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/collections/<em>collection-handle</em></code></td>
+                          <td>The collection</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://your-shop.com/collections/all</code></td>
+                          <td>The Collections tab</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    When the customer is not signed in, the account, orders and loyalty links open the sign-in screen.
+                  </p>
+
+                  <h3>Example in a Custom HTML block</h3>
+<pre><code>&lt;a href="https://your-shop.com/wishlist"&gt;My wishlist&lt;/a&gt;
+&lt;a href="https://your-shop.com/account/orders"&gt;My orders&lt;/a&gt;</code></pre>
+
+                  <h3>Apply a discount code</h3>
+                  <p>
+                    In a Custom HTML block, add <code>?discount=CODE</code> to one of these links to also apply a discount code to the cart, for example <code>https://your-shop.com/cart?discount=WELCOME10</code>.
+                  </p>
+
+                  <h3>Where these links work</h3>
+                  <ul>
+                    <li class="mb-2">Custom HTML blocks of the Home page</li>
+                    <li class="mb-2">Links of the menu</li>
+                    <li class="mb-2">Product descriptions</li>
+                    <li class="mb-2">Push notifications</li>
+                  </ul>
+
+                  <div class="alert alert-info d-flex" role="alert">
+                    <div>
+                      Any other page of your shop, such as <code>/account/login</code> or a link with <code>?view=</code>, still opens as a web page in the App.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <a href="@@webRoot/support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">
+              <i class="uil uil-arrow-left"></i>
+              <span>Back to FAQ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  @@include('_footer.html', {"currentPage": "support"})
+  @@include('_page-progress.html')
+  @@include('_scripts.html')
+  @@include('_cookie.html')
+</body>
+</html>

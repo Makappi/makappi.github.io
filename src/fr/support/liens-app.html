@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Makappi - Support > Liens vers les écrans de l'App</title>
+  <meta name="robots" content="noindex">
+  @@include('_head.html')
+  <script>
+    trackPage("Support/App-Links")
+  </script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
+  <div class="content-wrapper">
+    @@include('_header_fr.html', {"currentPage": "support"})
+
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-10 pb-12 pt-md-14 pb-md-16">
+        <div class="row text-center">
+          <div class="col-md-10 col-lg-8 col-xl-7 col-xxl-6 mx-auto">
+            <h1 class="display-1 mb-3">Quels liens ouvrent un écran de votre App ?</h1>
+            <nav class="d-inline-block" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="@@webRoot/fr/support/">FAQ</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Liens vers les écrans de l'App</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="row gx-0">
+          <div class="col-xl-8 mx-auto">
+            <section class="wrapper pt-8">
+              <div class="card">
+                <div class="card-body p-10">
+                  <p>
+                    Un lien vers votre boutique ouvre en général la page web correspondante dans l'App. Certains liens ouvrent à la place un <strong>écran de l'App</strong>, comme le panier ou les commandes du client. Utilisez-les pour faire d'un bloc <strong>HTML personnalisé</strong> de votre page d'accueil des raccourcis vers ces écrans.
+                  </p>
+
+                  <h3>Liens disponibles</h3>
+                  <p>
+                    Remplacez <code>votre-boutique.com</code> par le domaine de votre boutique.
+                  </p>
+                  <div class="table-responsive">
+                    <table class="table">
+                      <thead>
+                        <tr>
+                          <th scope="col">Lien</th>
+                          <th scope="col">Ouvre</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><code>https://votre-boutique.com/cart</code></td>
+                          <td>Le panier</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/wishlist</code></td>
+                          <td>Les favoris</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/account</code></td>
+                          <td>Le compte client</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/account/orders</code></td>
+                          <td>Les commandes du client</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/rewards</code></td>
+                          <td>Le programme de fidélité, quand une intégration de fidélité est activée</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/products/<em>handle-du-produit</em></code></td>
+                          <td>La fiche produit</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/collections/<em>handle-de-la-collection</em></code></td>
+                          <td>La collection</td>
+                        </tr>
+                        <tr>
+                          <td><code>https://votre-boutique.com/collections/all</code></td>
+                          <td>L'onglet Collections</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    Quand le client n'est pas connecté, les liens vers le compte, les commandes et la fidélité ouvrent l'écran de connexion.
+                  </p>
+
+                  <h3>Exemple dans un bloc HTML personnalisé</h3>
+<pre><code>&lt;a href="https://votre-boutique.com/wishlist"&gt;Mes favoris&lt;/a&gt;
+&lt;a href="https://votre-boutique.com/account/orders"&gt;Mes commandes&lt;/a&gt;</code></pre>
+
+                  <h3>Appliquer un code promo</h3>
+                  <p>
+                    Dans un bloc HTML personnalisé, ajoutez <code>?discount=CODE</code> à l'un de ces liens pour appliquer aussi un code promo au panier, par exemple <code>https://votre-boutique.com/cart?discount=BIENVENUE10</code>.
+                  </p>
+
+                  <h3>Où ces liens fonctionnent</h3>
+                  <ul>
+                    <li class="mb-2">Les blocs HTML personnalisés de la page d'accueil</li>
+                    <li class="mb-2">Les liens du menu</li>
+                    <li class="mb-2">Les descriptions de produits</li>
+                    <li class="mb-2">Les notifications push</li>
+                  </ul>
+
+                  <div class="alert alert-info d-flex" role="alert">
+                    <div>
+                      Les autres pages de votre boutique, comme <code>/account/login</code> ou un lien avec <code>?view=</code>, s'ouvrent toujours comme une page web dans l'App.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <a href="@@webRoot/fr/support/" class="btn btn-expand btn-soft-primary rounded-pill mt-10">
+              <i class="uil uil-arrow-left"></i>
+              <span>Retour à la FAQ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  @@include('_footer_fr.html', {"currentPage": "support"})
+  @@include('_page-progress.html')
+  @@include('_scripts.html')
+  @@include('_cookie_fr.html')
+</body>
+</html>

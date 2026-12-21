@@ -4,7 +4,7 @@ const { Transform } = require('node:stream');
 const path = require('node:path');
 const sharp = require('sharp');
 const gifsicle = require('imagemin-gifsicle')({ interlaced: true });
-const svgo = require('imagemin-svgo')({ plugins: [{ removeViewBox: false }] });
+const svgo = require('imagemin-svgo').default();
 
 async function optimize(contents, extension) {
   switch (extension) {

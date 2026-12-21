@@ -82,7 +82,7 @@ var gulp = require('gulp'),
     fileinclude = require('gulp-file-include'),
     beautify = require('./src/build/beautify'),
     concat = require('gulp-concat'),
-    newer = require('gulp-newer'),
+    newer = require('./src/build/newer'),
     replace = require('gulp-replace'),
     touch = require('gulp-touch-cmd');
     

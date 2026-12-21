@@ -208,3 +208,16 @@
       rgba($white, 0) 3.8px,
       rgba($white, 0) 10px);
 }
+@mixin alert-variant($background, $border, $color) {
+  color: $color;
+  @include gradient-bg($background);
+  border-color: $border;
+  .alert-link {
+    color: shade-color($color, 20%);
+  }
+}
+@mixin button-size($padding-y, $padding-x, $font-size, $border-radius) {
+  padding: $padding-y $padding-x;
+  @include font-size($font-size);
+  @include border-radius($border-radius, 0);
+}

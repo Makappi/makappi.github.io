@@ -2,6 +2,7 @@
 //	CARD
 //----------------------------------------------------------//
 .card {
+  color: inherit;
   box-shadow: $box-shadow-with-border;
   border: 0;
   &[class*="bg-"] {

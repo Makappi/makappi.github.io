@@ -34,6 +34,6 @@
     "imagemin-gifsicle": "~7.0.0",
     "imagemin-svgo": "~7.1.0",
     "sass": "1.49.0",
-    "sharp": "~0.34.5"
+    "sharp": "~0.35.5"
   }
 }

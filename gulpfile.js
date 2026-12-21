@@ -71,7 +71,6 @@ var gulp = require('gulp'),
     webserver = require('browser-sync'),
     reload = webserver.reload,
     plumber = require('gulp-plumber'),
-    sourcemaps = require('gulp-sourcemaps'),
     sass = require('gulp-sass')(require('sass')),
     sassUnicode = require('./src/build/sass-unicode'),
     autoprefixer = require('gulp-autoprefixer'),
@@ -144,10 +143,9 @@ gulp.task('css:dev', function () {
     .pipe(touch())
 });
 gulp.task('css:dist', function () {
-  return gulp.src(path.src.style)
+  return gulp.src(path.src.style, { sourcemaps: true })
     .pipe(newer(path.dist.style))
     .pipe(plumber())
-    .pipe(sourcemaps.init())
     .pipe(sass()
       .on('error', function (err) {
         sass.logError(err);
@@ -157,20 +155,19 @@ gulp.task('css:dist', function () {
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
-    .pipe(sourcemaps.write('.'))
-    .pipe(gulp.dest(path.dist.style))
+    .pipe(gulp.dest(path.dist.style, { sourcemaps: '.' }))
     .pipe(touch())
     .on('end', () => { reload(); });
 });
 
 // Move fonts
 gulp.task('fonts:dev', function () {
-  return gulp.src(path.src.fonts)
+  return gulp.src(path.src.fonts, { encoding: false })
     .pipe(newer(path.dev.fonts))
     .pipe(gulp.dest(path.dev.fonts));
 });
 gulp.task('fonts:dist', function () {
-  return gulp.src(path.src.fonts)
+  return gulp.src(path.src.fonts, { encoding: false })
     .pipe(newer(path.dist.fonts))
     .pipe(gulp.dest(path.dist.fonts));
 });
@@ -302,24 +299,24 @@ gulp.task('themejs:dist', function () {
 
 // Move media
 gulp.task('media:dev', function () {
-  return gulp.src(path.src.media)
+  return gulp.src(path.src.media, { encoding: false })
     .pipe(newer(path.dev.media))
     .pipe(gulp.dest(path.dev.media));
 });
 gulp.task('media:dist', function () {
-  return gulp.src(path.src.media)
+  return gulp.src(path.src.media, { encoding: false })
     .pipe(newer(path.dist.media))
     .pipe(gulp.dest(path.dist.media));
 });
 
 // Move docs
 gulp.task('docs:dev', function () {
-  return gulp.src(path.src.docs)
+  return gulp.src(path.src.docs, { encoding: false })
     .pipe(newer(path.dev.docs))
     .pipe(gulp.dest(path.dev.docs));
 });
 gulp.task('docs:dist', function () {
-  return gulp.src(path.src.docs)
+  return gulp.src(path.src.docs, { encoding: false })
     .pipe(newer(path.dist.docs))
     .pipe(gulp.dest(path.dist.docs));
 });
@@ -327,7 +324,7 @@ gulp.task('docs:dist', function () {
 // Image processing
 function processImages(destination, continueOnError = false) {
   return pipeline(
-    gulp.src(path.src.img),
+    gulp.src(path.src.img, { encoding: false }),
     newer(destination),
     optimizeImages({ continueOnError }),
     gulp.dest(destination)

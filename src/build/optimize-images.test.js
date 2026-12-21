@@ -20,7 +20,7 @@ async function fixtureDirectory(t) {
 async function processFiles(directory, options) {
   const files = [];
   await pipeline(
-    gulp.src(path.join(directory, '*')),
+    gulp.src(path.join(directory, '*'), { encoding: false }),
     optimizeImages(options),
     new Writable({ objectMode: true, write(file, encoding, callback) {
       files.push(file);

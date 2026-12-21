@@ -99,6 +99,17 @@ var config = {
 
 /* Tasks */
 
+var watching = false;
+
+function compileSass() {
+  return sass().on('error', function (error) {
+    sass.logError.call(this, error);
+    if (!watching) {
+      process.exitCode = 1;
+    }
+  });
+}
+
 // Start the server
 gulp.task('webserver', function () {
     webserver(config);
@@ -130,7 +141,7 @@ gulp.task('css:dev', function () {
   return gulp.src(path.src.style)
     .pipe(newer(path.dev.style))
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(beautify.css({ indent_size: 2, preserve_newlines: false, newline_between_rules: false }))
@@ -141,7 +152,7 @@ gulp.task('css:dist', function () {
   return gulp.src(path.src.style, { sourcemaps: true })
     .pipe(newer(path.dist.style))
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
@@ -167,7 +178,7 @@ gulp.task('fontcss:dev', function () {
   return gulp.src(path.src.fontcss)
     .pipe(newer(path.dev.fontcss))
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
@@ -179,7 +190,7 @@ gulp.task('fontcss:dist', function () {
   return gulp.src(path.src.fontcss)
     .pipe(newer(path.dist.fontcss))
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
@@ -193,7 +204,7 @@ gulp.task('fontcss:dist', function () {
 gulp.task('colorcss:dev', function () {
   return gulp.src(path.src.colorcss)
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(beautify.css({ indent_size: 2, preserve_newlines: false, newline_between_rules: false }))
@@ -203,7 +214,7 @@ gulp.task('colorcss:dev', function () {
 gulp.task('colorcss:dist', function () {
   return gulp.src(path.src.colorcss)
     .pipe(plumber())
-    .pipe(sass().on('error', sass.logError))
+    .pipe(compileSass())
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
@@ -388,6 +399,7 @@ gulp.task('build:dist',
 
 // Launching tasks when files change
 gulp.task('watch', function () {
+    watching = true;
     gulp.watch(path.watch.html, gulp.series('html:dist'));
     gulp.watch(path.watch.css, gulp.series('css:dist'));
     gulp.watch(path.watch.fontcss, gulp.series('fontcss:dist'));

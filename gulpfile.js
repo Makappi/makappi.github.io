@@ -73,7 +73,7 @@ var gulp = require('gulp'),
     plumber = require('gulp-plumber'),
     sourcemaps = require('gulp-sourcemaps'),
     sass = require('gulp-sass')(require('sass')),
-    sassUnicode = require('gulp-sass-unicode'),
+    sassUnicode = require('./src/build/sass-unicode'),
     autoprefixer = require('gulp-autoprefixer'),
     cleanCSS = require('gulp-clean-css'),
     uglify = require('gulp-uglify'),
@@ -82,9 +82,7 @@ var gulp = require('gulp'),
     del = require('del'),
     fileinclude = require('gulp-file-include'),
     beautify = require('gulp-beautify'),
-    minify = require('gulp-minify'),
     concat = require('gulp-concat'),
-    jsImport = require('gulp-js-import'),
     newer = require('gulp-newer'),
     replace = require('gulp-replace'),
     touch = require('gulp-touch-cmd');
@@ -270,7 +268,6 @@ gulp.task('pluginsjs:dev', function() {
       'node_modules/bootstrap/dist/js/bootstrap.bundle.js',
       path.src.vendorjs
     ])
-    .pipe(jsImport({hideConsole: true}))
     .pipe(concat('plugins.js'))
     .pipe(gulp.dest(path.dev.js))
     .pipe(touch())
@@ -280,7 +277,6 @@ gulp.task('pluginsjs:dist', function() {
       'node_modules/bootstrap/dist/js/bootstrap.bundle.js',
       path.src.vendorjs
     ])
-    .pipe(jsImport({hideConsole: true}))
     .pipe(concat('plugins.js'))
     .pipe(uglify())
     .pipe(gulp.dest(path.dist.js))

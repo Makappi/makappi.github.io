@@ -68,6 +68,8 @@ npm run build
 
 This compiles SCSS, minifies CSS/JS, optimizes images, processes HTML partials, and copies all assets to `docs/`.
 
+Support pages are published without their extension (`/support/updates`): the build strips `.html` from links to support pages, so keep writing it in `src/`. The former `.html` URLs keep working, and `_head.html` shows the short URL in the address bar.
+
 ## Deployment
 
 The site is deployed via GitHub Pages serving the `docs/` folder. After building, commit the updated `docs/` folder and push to trigger deployment.

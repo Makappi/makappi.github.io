@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../../assets/img/favicon.png">
   <link rel="stylesheet" href="../../assets/css/plugins.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -300,7 +305,7 @@
                   <p> Une seule annonce ne suffit pas. Rappelez régulièrement l'existence de l'App dans vos prochaines newsletters et publications, et ajoutez-la à vos emails automatiques (série de bienvenue, emails après achat) pour que chaque nouveau client en entende parler. </p>
                   <h3 id="offer" class="mt-8" style="scroll-margin-top: 8rem;">5. Donnez une raison de la télécharger</h3>
                   <p> Une offre réservée à l'App est ce qui convertit le mieux. Un message simple fonctionne très bien : <em>« 10 € offerts sur votre première commande dans l'App »</em>, repris dans votre bannière, vos emails et vos publications. </p>
-                  <p> Suivez notre guide pour créer un code promo quasiment exclusif à l'App, mis en avant sur l'Accueil de l'App et appliqué automatiquement : <a href="../../fr/support/codes-promo.html" class="hover">Comment proposer des codes promo dans votre App ?</a>
+                  <p> Suivez notre guide pour créer un code promo quasiment exclusif à l'App, mis en avant sur l'Accueil de l'App et appliqué automatiquement : <a href="../../fr/support/codes-promo" class="hover">Comment proposer des codes promo dans votre App ?</a>
                   </p>
                   <p>D'autres idées qui fonctionnent bien :</p>
                   <ul>
@@ -317,7 +322,7 @@
                     <li>N'en envoyez pas trop : un client agacé désactive les notifications.</li>
                   </ul>
                   <h3 id="measure" class="mt-8" style="scroll-margin-top: 8rem;">7. Mesurez les résultats</h3>
-                  <p> Suivez qui utilise l'App et qui y commande, puis comparez avant et après chaque action. Notre guide explique comment créer ces segments clients dans Shopify : <a href="../../fr/support/customer-segment.html" class="hover">Identifier les clients de l'App : metafield client et segments</a>. </p>
+                  <p> Suivez qui utilise l'App et qui y commande, puis comparez avant et après chaque action. Notre guide explique comment créer ces segments clients dans Shopify : <a href="../../fr/support/customer-segment" class="hover">Identifier les clients de l'App : metafield client et segments</a>. </p>
                   <p class="mt-8 mb-0"> Une question sur la promotion de votre App ? Écrivez-nous à <a href="mailto:support@makappi.com">support@makappi.com</a>. </p>
                 </div>
               </div>

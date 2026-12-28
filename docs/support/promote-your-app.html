@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../assets/img/favicon.png">
   <link rel="stylesheet" href="../assets/css/plugins.css">
   <link rel="stylesheet" href="../assets/css/style.css">
@@ -300,7 +305,7 @@
                   <p> One announcement is not enough. Remind customers about the App regularly in your next newsletters and posts, and add it to your automated emails (welcome series, post-purchase emails) so that every new customer hears about it. </p>
                   <h3 id="offer" class="mt-8" style="scroll-margin-top: 8rem;">5. Give customers a reason to download it</h3>
                   <p> An offer reserved for the App is what converts best. A simple message works very well: <em>"€10 off your first order in the App"</em>, used in your banner, your emails and your posts. </p>
-                  <p> Follow our guide to create a discount code that is almost exclusive to the App, displayed on the App Home page and applied automatically: <a href="../support/discount-codes.html" class="hover">How to offer discount codes in your App?</a>
+                  <p> Follow our guide to create a discount code that is almost exclusive to the App, displayed on the App Home page and applied automatically: <a href="../support/discount-codes" class="hover">How to offer discount codes in your App?</a>
                   </p>
                   <p>Other ideas that work well:</p>
                   <ul>
@@ -317,7 +322,7 @@
                     <li>Do not send too many: a customer who finds them annoying turns them off.</li>
                   </ul>
                   <h3 id="measure" class="mt-8" style="scroll-margin-top: 8rem;">7. Measure the results</h3>
-                  <p> Track who uses the App and who orders from it, then compare before and after each action. Our guide explains how to create these customer segments in Shopify: <a href="../support/customer-segment.html" class="hover">Identify app customers: customer metafield and segments</a>. </p>
+                  <p> Track who uses the App and who orders from it, then compare before and after each action. Our guide explains how to create these customer segments in Shopify: <a href="../support/customer-segment" class="hover">Identify app customers: customer metafield and segments</a>. </p>
                   <p class="mt-8 mb-0"> A question about promoting your App? Write to us at <a href="mailto:support@makappi.com">support@makappi.com</a>. </p>
                 </div>
               </div>

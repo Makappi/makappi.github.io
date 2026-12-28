@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../../assets/img/favicon.png">
   <link rel="stylesheet" href="../../assets/css/plugins.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -251,7 +256,7 @@
                   <p> Certains achats nécessitent le checkout Shopify complet. Dans ces cas, le bouton Apple Pay est masqué et vos clients utilisent le bouton habituel : </p>
                   <ul>
                     <li>
-                      <strong>Cart Hold</strong> : quand les réservations <a href="../../fr/support/cart-hold.html" class="hover-3">Cart Hold</a> sont actives, le bouton ne s'affiche pas, car le paiement doit passer par la réservation
+                      <strong>Cart Hold</strong> : quand les réservations <a href="../../fr/support/cart-hold" class="hover-3">Cart Hold</a> sont actives, le bouton ne s'affiche pas, car le paiement doit passer par la réservation
                     </li>
                     <li>
                       <strong>Abonnements</strong> : sur la fiche d'un produit vendu avec une option d'abonnement (selling plan), et dans le panier quand l'intégration Subscribfy est activée

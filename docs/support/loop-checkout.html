@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../assets/img/favicon.png">
   <link rel="stylesheet" href="../assets/css/plugins.css">
   <link rel="stylesheet" href="../assets/css/style.css">

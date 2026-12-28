@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../assets/img/favicon.png">
   <link rel="stylesheet" href="../assets/css/plugins.css">
   <link rel="stylesheet" href="../assets/css/style.css">
@@ -268,7 +273,7 @@
                     <li>Send a test notification to your phone and tap it.</li>
                   </ol>
                   <p> Use the main domain of your shop. Do not choose <strong>Open external URL</strong>: it opens the link in the browser instead of the App. If you use a dynamic link, test with a fixed product URL first: when the link is empty, the App opens on its homepage. </p>
-                  <p> Collections and other screens can be opened the same way: see <a href="../support/app-links.html">the links that open a screen of the App</a>. </p>
+                  <p> Collections and other screens can be opened the same way: see <a href="../support/app-links">the links that open a screen of the App</a>. </p>
                 </div>
               </div>
             </section>

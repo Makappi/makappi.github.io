@@ -20,6 +20,11 @@
   <meta property="og:site_name" content="Makappi" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../assets/img/favicon.png">
   <link rel="stylesheet" href="../assets/css/plugins.css">
   <link rel="stylesheet" href="../assets/css/style.css">
@@ -382,7 +387,7 @@
           </div>
           <!--/column -->
           <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-100" href="../fr/support/tiktok.html">
+            <a class="card shadow-lg lift h-100" href="../fr/support/tiktok">
               <div class="card-body p-5 d-flex flex-row">
                 <div>
                   <img class="w-11 h-11 fs-20 me-4" src="../assets/img/feature-page/logo-integrations/tiktok.svg" alt="TikTok" />
@@ -718,7 +723,7 @@
           </div>
           <!--/column -->
           <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-100" href="../fr/support/apple-pay.html">
+            <a class="card shadow-lg lift h-100" href="../fr/support/apple-pay">
               <div class="card-body p-5 d-flex flex-row">
                 <div>
                   <img class="w-11 h-11 fs-20 me-4" style="object-fit: contain;" src="../assets/img/feature-page/logo-integrations/apple-pay-logo.png" alt="Apple Pay" />

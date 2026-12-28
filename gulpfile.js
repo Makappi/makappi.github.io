@@ -90,13 +90,17 @@ var gulp = require('gulp'),
 /* Server */
 var config = {
     server: {
-        baseDir: './docs'
+        baseDir: './docs',
+        serveStaticOptions: { extensions: ['html'] }
     },
     port: 8080,
     open: false,
     ghostMode: false, // By setting true, clicks, scrolls and form inputs on any device will be mirrored to all others
     notify: false
 };
+
+/* Support pages are linked without their .html extension */
+var supportLinkExtension = /(href="(?:https:\/\/www\.makappi\.com\/|[.\/]*)(?:fr\/)?support\/[^"#?]+)\.html(?=["#?])/g;
 
 /* Tasks */
 
@@ -122,6 +126,7 @@ gulp.task('html:dev', function () {
     .pipe(newer({ dest: path.dev.html, extra: path.watch.partials }))
     .pipe(plumber())
     .pipe(fileinclude({ prefix: '@@', basepath: path.src.partials }))
+    .pipe(replace(supportLinkExtension, '$1'))
     .pipe(beautify.html({ indent_size: 2, preserve_newlines: false }))
     .pipe(gulp.dest(path.dev.html))
     .pipe(touch())
@@ -131,6 +136,7 @@ gulp.task('html:dist', function () {
     .pipe(newer({ dest: path.dist.html, extra: path.watch.partials }))
     .pipe(plumber())
     .pipe(fileinclude({ prefix: '@@', basepath: path.src.partials }))
+    .pipe(replace(supportLinkExtension, '$1'))
     .pipe(beautify.html({ indent_size: 2, preserve_newlines: false }))
     .pipe(gulp.dest(path.dist.html))
     .pipe(touch())

@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../../assets/img/favicon.png">
   <link rel="stylesheet" href="../../assets/css/plugins.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -210,64 +215,64 @@
                 <div class="card-body p-10">
                   <ul>
                     <li class="mb-1">
-                      <a href="../../fr/support/bien-commencer.html" class="hover more">Comment bien commencer à utiliser Makappi ?</a>
+                      <a href="../../fr/support/bien-commencer" class="hover more">Comment bien commencer à utiliser Makappi ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/produits-collections.html" class="hover more">Comment ajouter vos produits et vos collections ?</a>
+                      <a href="../../fr/support/produits-collections" class="hover more">Comment ajouter vos produits et vos collections ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/publication.html" class="hover more">Comment publier mon App sur l'App Store (Apple) et le Play Store (Android) ?</a>
+                      <a href="../../fr/support/publication" class="hover more">Comment publier mon App sur l'App Store (Apple) et le Play Store (Android) ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/stores.html" class="hover more">Votre page App Store (Apple) et Play Store (Android)</a>
+                      <a href="../../fr/support/stores" class="hover more">Votre page App Store (Apple) et Play Store (Android)</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/promouvoir-votre-app.html" class="hover more">Comment faire la promotion de votre App après sa sortie ?</a>
+                      <a href="../../fr/support/promouvoir-votre-app" class="hover more">Comment faire la promotion de votre App après sa sortie ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/mises-a-jour.html" class="hover more">Quand votre App est-elle mise à jour ?</a>
+                      <a href="../../fr/support/mises-a-jour" class="hover more">Quand votre App est-elle mise à jour ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/customer-api.html" class="hover more">Comment configurer les nouveaux comptes Client Shopify ?</a>
+                      <a href="../../fr/support/customer-api" class="hover more">Comment configurer les nouveaux comptes Client Shopify ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/unlock-upload-key.html" class="hover more">Comment réinitialiser la clé d'upload Android ?</a>
+                      <a href="../../fr/support/unlock-upload-key" class="hover more">Comment réinitialiser la clé d'upload Android ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/accepter-agreement-apple.html" class="hover more">Comment accepter l'agreement Apple Developer ?</a>
+                      <a href="../../fr/support/accepter-agreement-apple" class="hover more">Comment accepter l'agreement Apple Developer ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/convertir-compte-apple.html" class="hover more">Comment convertir un compte Apple Developer individuel en compte organisation ?</a>
+                      <a href="../../fr/support/convertir-compte-apple" class="hover more">Comment convertir un compte Apple Developer individuel en compte organisation ?</a>
                     </li>
-                    <li class="mb-1"><a href="../../fr/support/customer-segment.html" class="hover more">Identifier les clients de l’app : métachamp client et segments</a></li>
-                    <li class="mb-1"><a href="../../fr/support/codes-promo.html" class="hover more">Comment proposer des codes promo dans votre App ?</a></li>
-                    <li class="mb-1"><a href="../../fr/support/liens-app.html" class="hover more">Quels liens ouvrent un écran de votre App ?</a></li>
+                    <li class="mb-1"><a href="../../fr/support/customer-segment" class="hover more">Identifier les clients de l’app : métachamp client et segments</a></li>
+                    <li class="mb-1"><a href="../../fr/support/codes-promo" class="hover more">Comment proposer des codes promo dans votre App ?</a></li>
+                    <li class="mb-1"><a href="../../fr/support/liens-app" class="hover more">Quels liens ouvrent un écran de votre App ?</a></li>
                   </ul>
                   <h3>Integrations</h3>
                   <ul>
                     <li class="mb-1">
-                      <a href="../../fr/support/facebook.html" class="hover more">Comment intégrer Facebook ?</a>
+                      <a href="../../fr/support/facebook" class="hover more">Comment intégrer Facebook ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/smile.html" class="hover more">Comment intégrer Smile ?</a>
+                      <a href="../../fr/support/smile" class="hover more">Comment intégrer Smile ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/klaviyo.html" class="hover more">Comment intégrer Klaviyo ?</a>
+                      <a href="../../fr/support/klaviyo" class="hover more">Comment intégrer Klaviyo ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/gorgias.html" class="hover more">Comment intégrer Gorgias ?</a>
+                      <a href="../../fr/support/gorgias" class="hover more">Comment intégrer Gorgias ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/judge-me.html" class="hover more">Comment intégrer JudgeMe ?</a>
+                      <a href="../../fr/support/judge-me" class="hover more">Comment intégrer JudgeMe ?</a>
                     </li>
                     <li class="mb-1">
-                      <a href="../../fr/support/flits.html" class="hover more">Comment intégrer Flits Wishlist ?</a>
+                      <a href="../../fr/support/flits" class="hover more">Comment intégrer Flits Wishlist ?</a>
                     </li>
-                    <li class="mb-1"><a href="../../fr/support/join-stories.html" class="hover more">Configurer JOIN Stories</a></li>
-                    <li class="mb-1"><a href="../../fr/support/biscuits-bundles.html" class="hover more">Configurer Biscuits Bundles</a></li>
-                    <li class="mb-1"><a href="../../fr/support/loop-subscriptions.html" class="hover more">Configurer Loop Subscriptions</a></li>
-                    <li class="mb-1"><a href="../../fr/support/apple-pay.html" class="hover more">Comment fonctionne Apple Pay dans votre app ?</a></li>
-                    <li class="mb-1"><a href="../../fr/support/make.html" class="hover more">Comment créer des campagnes push avec Make ?</a></li>
+                    <li class="mb-1"><a href="../../fr/support/join-stories" class="hover more">Configurer JOIN Stories</a></li>
+                    <li class="mb-1"><a href="../../fr/support/biscuits-bundles" class="hover more">Configurer Biscuits Bundles</a></li>
+                    <li class="mb-1"><a href="../../fr/support/loop-subscriptions" class="hover more">Configurer Loop Subscriptions</a></li>
+                    <li class="mb-1"><a href="../../fr/support/apple-pay" class="hover more">Comment fonctionne Apple Pay dans votre app ?</a></li>
+                    <li class="mb-1"><a href="../../fr/support/make" class="hover more">Comment créer des campagnes push avec Make ?</a></li>
                   </ul>
                   <br /><br />
                   <h3 className="mt-10">Vous avez une autre question ?</h3>

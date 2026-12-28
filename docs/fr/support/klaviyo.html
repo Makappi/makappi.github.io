@@ -6,6 +6,11 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (/\/support\/[^/]+\.html$/.test(location.pathname)) {
+      history.replaceState(history.state, "", location.pathname.replace(/(\/)index\.html$|\.html$/, "$1") + location.search + location.hash)
+    }
+  </script>
   <link rel="shortcut icon" href="../../assets/img/favicon.png">
   <link rel="stylesheet" href="../../assets/css/plugins.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -262,7 +267,7 @@
                     <li>Envoyez une notification de test sur votre téléphone et touchez-la.</li>
                   </ol>
                   <p> Utilisez le domaine principal de votre boutique. Ne choisissez pas <strong>Open external URL</strong> : le lien s'ouvrirait dans le navigateur et non dans l'App. Si vous utilisez un lien dynamique, testez d'abord avec l'URL fixe d'un produit : quand le lien est vide, l'App s'ouvre sur sa page d'accueil. </p>
-                  <p> Les collections et d'autres écrans s'ouvrent de la même façon : voir <a href="../../support/app-links.html">les liens qui ouvrent un écran de l'App</a> (en anglais). </p>
+                  <p> Les collections et d'autres écrans s'ouvrent de la même façon : voir <a href="../../support/app-links">les liens qui ouvrent un écran de l'App</a> (en anglais). </p>
                 </div>
               </div>
             </section>

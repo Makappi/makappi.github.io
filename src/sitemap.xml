@@ -121,10 +121,6 @@
                href="https://www.makappi.com/fr/tarifs"/>
     </url>
     <url>
-        <loc>https://www.makappi.com/fr/mentions</loc>
-        <priority>0.30</priority>
-    </url>
-    <url>
         <loc>https://www.makappi.com/fr/blog/</loc>
         <priority>0.80</priority>
     </url>

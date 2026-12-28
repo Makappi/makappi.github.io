@@ -253,6 +253,16 @@
                     <li>Pour configurer les Push iOS : <a href="https://help.klaviyo.com/hc/en-us/articles/360023213971" target="_blank">cliquez-ici</a></li>
                     <li>Pour configurer les Push Android : <a href="https://help.klaviyo.com/hc/en-us/articles/14750928993307" target="_blank">cliquez-ici</a></li>
                   </ul>
+                  <h3 id="open-product">Ouvrir un produit depuis une Notification Push Klaviyo</h3>
+                  <p> Par défaut, une Notification Push Klaviyo ouvre l'App sur sa page d'accueil. Pour ouvrir un produit, ajoutez son lien dans Klaviyo : </p>
+                  <ol>
+                    <li>Dans l'éditeur du message, ouvrez l'onglet <strong>Behaviors</strong>.</li>
+                    <li>Sous <strong>Open action</strong>, sélectionnez <strong>Deep link</strong> à la place de <strong>Open app</strong>.</li>
+                    <li>Saisissez l'URL du produit sur votre boutique, par exemple <code>https://votre-boutique.com/products/<em>identifiant-du-produit</em></code>. Si Klaviyo affiche un champ iOS et un champ Android, remplissez les deux.</li>
+                    <li>Envoyez une notification de test sur votre téléphone et touchez-la.</li>
+                  </ol>
+                  <p> Utilisez le domaine principal de votre boutique. Ne choisissez pas <strong>Open external URL</strong> : le lien s'ouvrirait dans le navigateur et non dans l'App. Si vous utilisez un lien dynamique, testez d'abord avec l'URL fixe d'un produit : quand le lien est vide, l'App s'ouvre sur sa page d'accueil. </p>
+                  <p> Les collections et d'autres écrans s'ouvrent de la même façon : voir <a href="../../support/app-links.html">les liens qui ouvrent un écran de l'App</a> (en anglais). </p>
                 </div>
               </div>
             </section>

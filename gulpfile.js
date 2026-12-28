@@ -81,6 +81,7 @@ var gulp = require('gulp'),
     { deleteAsync: del } = require('del'),
     fileinclude = require('gulp-file-include'),
     beautify = require('./src/build/beautify'),
+    relativeSources = require('./src/build/relative-sources'),
     concat = require('gulp-concat'),
     newer = require('./src/build/newer'),
     replace = require('gulp-replace'),
@@ -156,6 +157,7 @@ gulp.task('css:dist', function () {
     .pipe(sassUnicode())
     .pipe(autoprefixer())
     .pipe(cleanCSS())
+    .pipe(relativeSources())
     .pipe(gulp.dest(path.dist.style, { sourcemaps: '.' }))
     .pipe(touch())
     .on('end', () => { reload(); });

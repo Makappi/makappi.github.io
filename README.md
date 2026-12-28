@@ -68,7 +68,7 @@ npm run build
 
 This compiles SCSS, minifies CSS/JS, optimizes images, processes HTML partials, and copies all assets to `docs/`.
 
-Support pages are published without their extension (`/support/updates`): the build strips `.html` from links to support pages, so keep writing it in `src/`. The former `.html` URLs keep working, and `_head.html` shows the short URL in the address bar.
+Pages are published without their extension (`/pricing`, `/support/updates`): the build strips `.html` from internal links, so keep writing it in `src/`. Write absolute URLs (`canonical`, `hreflang`, `og:url`, sitemap) without it, and give every indexed page a `canonical`. The former `.html` URLs keep working, and `_head.html` shows the short URL in the address bar.
 
 ## Deployment
 

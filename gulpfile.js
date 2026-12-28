@@ -99,8 +99,8 @@ var config = {
     notify: false
 };
 
-/* Support pages are linked without their .html extension */
-var supportLinkExtension = /(href="(?:https:\/\/www\.makappi\.com\/|[.\/]*)(?:fr\/)?support\/[^"#?]+)\.html(?=["#?])/g;
+/* Site pages are linked without their .html extension */
+var pageLinkExtension = /(href="(?:https:\/\/www\.makappi\.com\/)?[^":#?]+)\.html(?=["#?])/g;
 
 /* Tasks */
 
@@ -126,7 +126,7 @@ gulp.task('html:dev', function () {
     .pipe(newer({ dest: path.dev.html, extra: path.watch.partials }))
     .pipe(plumber())
     .pipe(fileinclude({ prefix: '@@', basepath: path.src.partials }))
-    .pipe(replace(supportLinkExtension, '$1'))
+    .pipe(replace(pageLinkExtension, '$1'))
     .pipe(beautify.html({ indent_size: 2, preserve_newlines: false }))
     .pipe(gulp.dest(path.dev.html))
     .pipe(touch())
@@ -136,7 +136,7 @@ gulp.task('html:dist', function () {
     .pipe(newer({ dest: path.dist.html, extra: path.watch.partials }))
     .pipe(plumber())
     .pipe(fileinclude({ prefix: '@@', basepath: path.src.partials }))
-    .pipe(replace(supportLinkExtension, '$1'))
+    .pipe(replace(pageLinkExtension, '$1'))
     .pipe(beautify.html({ indent_size: 2, preserve_newlines: false }))
     .pipe(gulp.dest(path.dist.html))
     .pipe(touch())

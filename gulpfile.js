@@ -67,7 +67,8 @@ var path = {
 };
 
 /* Include gulp and plugins */
-var gulp = require('gulp'),
+var fs = require('node:fs'),
+    gulp = require('gulp'),
     webserver = require('browser-sync'),
     reload = webserver.reload,
     plumber = require('gulp-plumber'),
@@ -87,8 +88,18 @@ var gulp = require('gulp'),
     replace = require('gulp-replace'),
     touch = require('gulp-touch-cmd');
     
+/* Like GitHub Pages, serve page.html for /page even when a page/ folder exists */
+function servePageBeforeFolder(request, response, next) {
+    var [pathname, query] = request.url.split('?');
+    if (!pathname.endsWith('/') && fs.existsSync('docs' + pathname + '.html')) {
+        request.url = pathname + '.html' + (query ? '?' + query : '');
+    }
+    next();
+}
+
 /* Server */
 var config = {
+    middleware: [servePageBeforeFolder],
     server: {
         baseDir: './docs',
         serveStaticOptions: { extensions: ['html'] }

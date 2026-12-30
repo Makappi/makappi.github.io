@@ -109,6 +109,10 @@
                href="https://www.makappi.com/fr/realisations"/>
     </url>
     <url>
+        <loc>https://www.makappi.com/fr/realisations/lashile</loc>
+        <priority>0.60</priority>
+    </url>
+    <url>
         <loc>https://www.makappi.com/fr/tarifs</loc>
         <priority>0.80</priority>
         <xhtml:link

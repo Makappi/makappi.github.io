@@ -70,6 +70,10 @@ This compiles SCSS, minifies CSS/JS, optimizes images, processes HTML partials, 
 
 Pages are published without their extension (`/pricing`, `/support/updates`): the build strips `.html` from internal links, so keep writing it in `src/`. Write absolute URLs (`canonical`, `hreflang`, `og:url`, sitemap) without it, and give every indexed page a `canonical`. The former `.html` URLs keep working, and `_head.html` shows the short URL in the address bar.
 
+## Portfolio
+
+Each client is described once in `src/partials/_portfolio_client_<slug>.html` (name, store links, screenshots). The lists (`portfolio.html`, `fr/realisations.html`) and the client pages (`portfolio/<slug>.html`, `fr/realisations/<slug>.html`) include it. An empty `playStore` hides the Google Play button. To add a client: create this partial and both pages, add it to both lists and to the sitemap, and provide a 1200 x 630 `<Client>-Share-fr.jpg` for link previews.
+
 ## Deployment
 
 The site is deployed via GitHub Pages serving the `docs/` folder. After building, commit the updated `docs/` folder and push to trigger deployment.

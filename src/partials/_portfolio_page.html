@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Makappi - @@name</title>
+    <link rel="canonical" href="https://www.makappi.com/portfolio/@@slug" />
+
+    <link rel="alternate" hreflang="fr" href="https://www.makappi.com/fr/realisations/@@slug" />
+    <link rel="alternate" hreflang="en" href="https://www.makappi.com/portfolio/@@slug" />
+    <link rel="alternate" hreflang="x-default" href="https://www.makappi.com/portfolio/@@slug" />
+
+    <meta name="description" content="The @@name Mobile App for @@platforms, created with Makappi">
+
+    <meta property="og:title" content="The @@name mobile app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.makappi.com/portfolio/@@slug" />
+    <meta property="og:image" content="https://www.makappi.com/assets/img/portfolio/@@shareImage" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:description" content="Available on @@platforms, created with Makappi" />
+    <meta property="og:site_name" content="Makappi" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    @@include('_head.html')
+    <script>
+        trackPage("Portfolio @@tracking")
+    </script>
+</head>
+
+<body>
+    <div class="content-wrapper">
+        @@include('_header.html', {"currentPage": "portfolio"})
+
+        <section class="wrapper bg-light">
+            <div class="container pt-10 pb-12">
+                <div class="row text-center">
+                    @@include('_portfolio_client_@@slug.html', {"lang": "en", "detail": true})
+                </div>
+
+                <div class="text-center">
+                    <a class="btn btn-primary rounded-pill" href="@@webRoot/portfolio.html">See our full portfolio</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    @@include('_footer.html', {"currentPage": "portfolio"})
+    @@include('_page-progress.html')
+    @@include('_scripts.html')
+    @@include('_cookie.html')
+</body>
+
+</html>
